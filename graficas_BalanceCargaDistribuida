@@ -1,0 +1,74 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# =====================================================
+# CARGAR DATOS
+# =====================================================
+
+df = pd.read_csv("resultados_balanceo.csv")
+
+# Convertir columnas a tipo correcto
+df["carga"] = df["carga"].astype(int)
+df["tiempo"] = df["tiempo"].astype(float)
+
+print("Datos cargados correctamente:")
+print(df.head())
+
+# =====================================================
+# 1. BOXPLOT GENERAL POR TÉCNICA
+# =====================================================
+
+plt.figure()
+df.boxplot(column="tiempo", by="tecnica")
+plt.title("Comparación de tiempos por técnica de balanceo")
+plt.suptitle("")
+plt.xlabel("Técnica")
+plt.ylabel("Tiempo de ejecución (s)")
+plt.grid(True)
+plt.show()
+
+# =====================================================
+# 2. BOXPLOT POR CARGA (SEPARADO)
+# =====================================================
+
+cargas = sorted(df["carga"].unique())
+
+for carga in cargas:
+    subset = df[df["carga"] == carga]
+
+    plt.figure()
+    subset.boxplot(column="tiempo", by="tecnica")
+    plt.title(f"Tiempos por técnica – Carga = {carga} peticiones")
+    plt.suptitle("")
+    plt.xlabel("Técnica")
+    plt.ylabel("Tiempo de ejecución (s)")
+    plt.grid(True)
+    plt.show()
+
+# =====================================================
+# 3. PROMEDIO DE TIEMPO VS CARGA
+# =====================================================
+
+promedios = df.groupby(["carga", "tecnica"])["tiempo"].mean().unstack()
+
+plt.figure()
+promedios.plot(marker="o")
+plt.title("Tiempo promedio vs nivel de carga")
+plt.xlabel("Número de peticiones")
+plt.ylabel("Tiempo promedio (s)")
+plt.grid(True)
+plt.show()
+
+# =====================================================
+# 4. DESVIACIÓN ESTÁNDAR (ESTABILIDAD)
+# =====================================================
+
+desv = df.groupby(["carga", "tecnica"])["tiempo"].std().unstack()
+
+plt.figure()
+desv.plot(marker="o")
+plt.title("Desviación estándar vs nivel de carga")
+plt.xlabel("Número de peticiones")
+plt.ylabel("Desviación estándar (s)")
+plt.grid(True)
+plt.show()

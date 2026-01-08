@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC-PR\\Downloads\\balanceCargaDistribuida\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5147506B-8950-48F4-B4B4-C4F8F4180544}|balanceCargaDistribuida\\balanceCargaDistribuida.vcxproj|C:\\Users\\PC-PR\\Downloads\\balanceCargaDistribuida\\balanceCargaDistribuida\\balanceCargaDistribuida.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5147506B-8950-48F4-B4B4-C4F8F4180544}|balanceCargaDistribuida\\balanceCargaDistribuida.vcxproj|solutionrelative:balanceCargaDistribuida\\balanceCargaDistribuida.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "balanceCargaDistribuida.cpp",
+              "DocumentMoniker": "C:\\Users\\PC-PR\\Downloads\\balanceCargaDistribuida\\balanceCargaDistribuida\\balanceCargaDistribuida.cpp",
+              "RelativeDocumentMoniker": "balanceCargaDistribuida\\balanceCargaDistribuida.cpp",
+              "ToolTip": "C:\\Users\\PC-PR\\Downloads\\balanceCargaDistribuida\\balanceCargaDistribuida\\balanceCargaDistribuida.cpp",
+              "RelativeToolTip": "balanceCargaDistribuida\\balanceCargaDistribuida.cpp",
+              "ViewState": "AgIAAMgAAAAAAAAAAAAQwNsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-08T08:37:50.957Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
